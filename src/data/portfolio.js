@@ -2,8 +2,8 @@ import { Github, Linkedin, Mail, FileText, Code, Database, Server, Terminal, Cpu
 
 export const personalInfo = {
     name: "Atharv Inamdar",
-    title: "Computer Engineering Student | Full-Stack Developer",
-    intro: "I build smart, scalable, and practical tech solutions. Passionate about AI, full-stack development, and crafting seamless user experiences.",
+    title: "Systems Engineer at Tata Consultancy Services (TCS) | Full-Stack Developer",
+    intro: "I build practical software solutions across full-stack development, AI, and modern web technologies. Currently working as a Systems Engineer at TCS.",
     email: "atharvinamdar595@gmail.com",
     github: "https://github.com/AthInamdar",
     linkedin: "http://linkedin.com/in/atharv-inamdar-149247285/",
@@ -52,6 +52,16 @@ export const skills = [
 ];
 
 export const projects = [
+    {
+        id: 10,
+        title: "Savorly – Recipe Recommendation App",
+        description:
+            "A recipe discovery and recommendation web app built to help people find meals to cook. Developed with Next.js and React, with Supabase for backend and data services.",
+        techStack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
+        github: "https://github.com/AthInamdar/savorly-recipe-app",
+        demo: "",
+        image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=1000",
+    },
     {
         id: 1,
         title: "NiyatKalpa – BE Final Year Project",
@@ -161,6 +171,14 @@ export const projects = [
 
 
 export const experience = [
+    {
+        id: 3,
+        role: "Systems Engineer",
+        company: "Tata Consultancy Services (TCS)",
+        period: "November 2026 – Present",
+        description:
+            "Working as a Systems Engineer at TCS, building practical experience in software engineering and strengthening skills in Java, Spring Boot, Angular, and full-stack development.",
+    },
     {
         id: 1,
         role: "AI Transformation Consultant – Virtual Internship",
