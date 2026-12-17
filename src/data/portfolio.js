@@ -53,16 +53,6 @@ export const skills = [
 
 export const projects = [
     {
-        id: 10,
-        title: "Savorly – Recipe Recommendation App",
-        description:
-            "A recipe discovery and recommendation web app built to help people find meals to cook. Developed with Next.js and React, with Supabase for backend and data services.",
-        techStack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
-        github: "https://github.com/AthInamdar/savorly-recipe-app",
-        demo: "",
-        image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=1000",
-    },
-    {
         id: 1,
         title: "NiyatKalpa – BE Final Year Project",
         description:
@@ -71,6 +61,16 @@ export const projects = [
         github: "https://github.com/AthInamdar/NiyatKalpa.git",
         demo: "",
         image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=1000",
+    },
+    {
+        id: 10,
+        title: "Savorly – Recipe Recommendation App",
+        description:
+            "A recipe discovery and recommendation web app built to help people find meals to cook. Developed with Next.js and React, with Supabase for backend and data services.",
+        techStack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
+        github: "https://github.com/AthInamdar/savorly-recipe-app",
+        demo: "",
+        image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=1000",
     },
 
     {
